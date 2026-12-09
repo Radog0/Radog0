@@ -1,16 +1,15 @@
-## Hi there 👋
-
-<!--
-**Radog0/Radog0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Salut! Sunt Popescu Evelin.
+Student în anul II la **UPG / Specializarea Informatică**, pasionat de dezvoltarea software și
+algoritmică
+## Tehnologii și limbaje:
+* **Limbaje:** C, C++, Python, SQL
+* **Tehnologii:** Git, GitHub, Code::Blocks, VS Code, Linux
+* **Concepte:** Structuri de date și algoritmi, Programare orientată pe obiecte
+## Educație
+* **2025 – Prezent:** Studii de Licență în Informatică, **UPG Ploiești**
+* **2021 – 2025:** Liceul Teoretic Brancoveanu Voda – Profil - Filologie
+## Proiecte Principale:
+1. **[Program matematica-Tabel contingenta (C++)](https://github.com/Radog0/Program-Matematica---Tabel-Contingenta)** 
+## Contact
+* **e-mail:** evelinpopescu20@gmail.com
+* **LinkedIn:** [linkedin.com/in/profilul-tau](https://www.linkedin.com/in/popescu-evelin-75053a3b7/)
